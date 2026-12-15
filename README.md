@@ -7,7 +7,7 @@
 </a>
 
 <a href="https://jhez-cafe.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=19&duration=3000&pause=1100&color=C4552F&center=true&vCenter=true&width=760&lines=Now+brewing%3A+AI-first+engineering+at+Ed3N+Ventures;Dengue+forecasts+2%E2%80%938+weeks+ahead;Taglish+image+search+that+runs+on+your+phone;Open+for+AI+engineering+internships+%26+research" alt="Now brewing: AI-first engineering at Ed3N Ventures" />
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=19&duration=3000&pause=1100&color=C4552F&center=true&vCenter=true&width=760&lines=Now+brewing%3A+AI+agents+at+ED3N+Ventures;Dengue+forecasts+2%E2%80%938+weeks+ahead;Taglish+image+search+that+runs+on+your+phone;Open+for+AI+engineering+internships+%26+research" alt="Now brewing: AI agents at ED3N Ventures" />
 </a>
 
 <br />
@@ -34,16 +34,16 @@
 <a name="about"></a>
 <img src="./assets/section-about.svg" width="100%" alt="02 · About the Barista" />
 
-Hi, I'm **Jhezra**. I build AI systems and the software that makes them useful. I'm a Computer Science student at **FEU Institute of Technology** (Software Engineering, class of 2027), a **DOST-SEI** and **University Elite Scholar**, and a Software Engineering Intern at **Ed3N Ventures**.
+Hi, I'm **Jhezra**. I build AI systems and the software that makes them useful. I'm a Computer Science student at **FEU Institute of Technology** (Software Engineering, class of 2027), a **DOST-SEI** and **University Elite Scholar**, and a Software Engineering Intern at **ED3N Ventures**. In January 2027 I join **Procter & Gamble** (Global Business Services) as an IT intern.
 
-- **Agents:** at Ed3N I direct coding agents across two production projects. My own effort goes into the harnesses, guardrails and code review that keep their output accountable.
+- **On-device AI:** I lead model performance and search indexing for my thesis, **KitaKo**, which searches your photos in Taglish, entirely on an Android phone. Fine-tuning raised Recall@1 from 0.27 to 0.41, and a search takes about a third of a second.
 - **Machine learning:** I led Team DiagNodes to win the **Philippine Junior Data Science Challenge 2026** with **EpiLag-PH**, and built the model that forecasts dengue cases 2–8 weeks ahead.
-- **On-device AI:** my thesis, **KitaKo**, searches your photos in Taglish, entirely on an Android phone.
+- **Agents:** at ED3N I work on an AI agent's system prompt, a backend that connects agents to Telegram and WhatsApp, and the instructions and guardrails that keep coding agents accountable.
 
-I also led the web development team, and earlier the academics committee, of the **FEU Tech ACM Student Chapter**.
+I also led the backend for **CS Expo 2026**, and before that the web team of the **FEU Tech ACM Student Chapter**.
 
 <div align="center">
-  <img src="./assets/loyalty-card.svg" width="100%" alt="Loyalty card stamps: 3.8 GPA, DOST-SEI Scholar, University Elite Scholar, Gold Dean's List, FEU Tech CS 2027, PJDSC 2026 Champion, Ed3N SWE Intern" />
+  <img src="./assets/loyalty-card.svg" width="100%" alt="Loyalty card stamps: 3.8 GPA, DOST-SEI Scholar, University Elite Scholar, Gold Dean's List, FEU Tech CS 2027, PJDSC 2026 Champion, ED3N SWE Intern" />
 </div>
 
 <br />
@@ -52,9 +52,9 @@ I also led the web development team, and earlier the academics committee, of the
 <img src="./assets/section-ingredients.svg" width="100%" alt="03 · The Ingredients" />
 
 <div align="center">
-  <img src="./assets/ingredients.svg" width="100%" alt="Chalkboard menu, with the project that used each skill. AI and ML: PyTorch, LoRA fine-tuning, SigLIP-2, ONNX INT8, ANN indexing, LightGBM and SHAP, agentic development, prompt and harness engineering. Backend and data: Python, FastAPI, PostgreSQL, SQL, C++, Git. Web and mobile: TypeScript, JavaScript, Next.js, React, Tailwind CSS, Flutter, Dart." />
+  <img src="./assets/ingredients.svg" width="100%" alt="Chalkboard menu, with the project that used each skill. ML and retrieval: PyTorch, SigLIP-2 and LoRA, model evaluation, HNSW vector search, ONNX and INT8, LightGBM, conformal prediction, SHAP. LLMs and agents: system-prompt design, agent instructions, agent guardrails, AI-assisted development, knowledge graphs, Cognee. Software: Python, FastAPI, TypeScript, React, Next.js, SQL and Supabase, Flutter and Dart, C++." />
   <br /><br />
-  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,postgres,cpp,ts,js,nextjs,react,tailwind,flutter,dart,supabase,prisma,vite,git&perline=16" alt="Tech icons" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,ts,cpp,dart,flutter,react,nextjs,nestjs,postgres,supabase,docker,git&perline=14" alt="Tech icons" />
 </div>
 
 <br />
@@ -91,7 +91,7 @@ I also led the web development team, and earlier the academics committee, of the
 | `No.07` | **CitySense Live Geo** | Geospatial cockpit for urban planning, with a DeepSeek R1-backed planning assistant | TypeScript · Leaflet · Vite · Node.js | [code](https://github.com/Romeo-04/citysense-live-geo) |
 | `No.08` | **STARSight** | Civic-tech dashboard for DOST-SEI's STAR program | FastAPI · pandas · Nuxt 3 · Leaflet · Chart.js | [code](https://github.com/Romeo-04/datara) |
 | `No.09` | **Codex Fuel** | VS Code sidebar that tracks your Codex CLI usage | TypeScript · VS Code Extension API | [code](https://github.com/Romeo-04/codex-fuel) |
-| `No.10` | **CS Expo 2026** | Event platform for FEU Tech's Computer Science capstone showcase | Next.js · Supabase · PostgreSQL · Zod | [live](https://fit-cs-expo.vercel.app) |
+| `No.10` | **CS Expo 2026** | Event platform for FEU Tech's Computer Science showcase. I led the backend, with QR registration and offline door checks | Next.js · Supabase · PostgreSQL · Zod | [live](https://fit-cs-expo.vercel.app) |
 | `No.11` | **Homestead** | Co-op space-mission game for the NASA Space Apps Challenge 2026 | TypeScript · Canvas · PeerJS · Web Audio | [play](https://seedlign.itch.io/homestead) · [code](https://github.com/TadeyRuk/Homestead) |
 | `No.12` | **TrackHab** | Habit tracker with contribution-style heatmaps | Next.js · Prisma · PostgreSQL · NextAuth | [live](https://smart-habit-tracker-fawn.vercel.app) · [code](https://github.com/Romeo-04/smart-habit-tracker) |
 | `No.13` | **ACMX Merch Shop** | E-commerce for a 400+ member student org | Next.js 14 · Prisma · Supabase · Zustand · GSAP | *in-house* |
@@ -104,7 +104,7 @@ I also led the web development team, and earlier the academics committee, of the
 <img src="./assets/section-roast.svg" width="100%" alt="06 · The Roast Log" />
 
 <p align="center">
-  <img src="./assets/roast-log.svg" width="560" alt="Receipt: Software Engineering Intern at Ed3N Ventures (Jul 2026 to now); Lead Web Developer, FEU Tech ACM (Aug 2025 to Aug 2026); Director for Academics, FEU Tech ACM (Aug 2024 to Aug 2025); BS Computer Science at FEU Institute of Technology, class of 2027" />
+  <img src="./assets/roast-log.svg" width="560" alt="Receipt: Incoming IT Intern at Procter & Gamble (from Jan 2027); Software Engineering Intern at ED3N Ventures (Jul 2026 to now); Head of Development, Backend for CS Expo 2026 (Sep to Nov 2026); Lead Web Developer, FEU Tech ACM (Aug 2025 to Aug 2026); Director for Academics, FEU Tech ACM (Aug 2024 to Aug 2025); BS Computer Science at FEU Institute of Technology, class of 2027" />
 </p>
 
 <br />
@@ -113,7 +113,7 @@ I also led the web development team, and earlier the academics committee, of the
 <img src="./assets/section-wall.svg" width="100%" alt="07 · On the Wall" />
 
 <div align="center">
-  <img src="./assets/on-the-wall.svg" width="100%" alt="Framed awards: competitions, honors and certifications" />
+  <img src="./assets/on-the-wall.svg" width="100%" alt="Framed awards: competitions, honors, programs and certifications" />
 </div>
 
 <br />
