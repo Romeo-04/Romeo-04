@@ -3,11 +3,11 @@
 <div align="center">
 
 <a href="https://jhez-cafe.vercel.app">
-  <img src="./assets/header.svg" width="100%" alt="Jhezra's Café: a storefront illustration with a card introducing Jhezra A. Tolentino, Software & AI Engineer" />
+  <img src="./assets/header.svg" width="100%" alt="Jhezra's Café: a storefront illustration with a card introducing Jhezra A. Tolentino, AI Engineer" />
 </a>
 
 <a href="https://jhez-cafe.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=19&duration=3000&pause=1100&color=C4552F&center=true&vCenter=true&width=760&lines=Now+brewing%3A+AI-first+engineering+at+Ed3N+Ventures;Full-stack+web+%C2%B7+on-device+ML+%C2%B7+agentic+development;Taglish+image+search+that+runs+on+your+phone;Open+for+SWE+internships+%26+research+roles" alt="Now brewing: AI-first engineering at Ed3N Ventures" />
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=19&duration=3000&pause=1100&color=C4552F&center=true&vCenter=true&width=760&lines=Now+brewing%3A+AI-first+engineering+at+Ed3N+Ventures;Dengue+forecasts+2%E2%80%938+weeks+ahead;Taglish+image+search+that+runs+on+your+phone;Open+for+AI+engineering+internships+%26+research" alt="Now brewing: AI-first engineering at Ed3N Ventures" />
 </a>
 
 <br />
@@ -34,12 +34,16 @@
 <a name="about"></a>
 <img src="./assets/section-about.svg" width="100%" alt="02 · About the Barista" />
 
-Hi, I'm **Jhezra**, a Computer Science student at **FEU Institute of Technology** (Software Engineering, class of 2027), a **DOST-SEI** and **University Elite Scholar**, and a Software Engineering Intern at **Ed3N Ventures**.
+Hi, I'm **Jhezra**. I build AI systems and the software that makes them useful. I'm a Computer Science student at **FEU Institute of Technology** (Software Engineering, class of 2027), a **DOST-SEI** and **University Elite Scholar**, and a Software Engineering Intern at **Ed3N Ventures**.
 
-At Ed3N I work **AI-first**: I direct coding agents instead of hand-writing every line, and I put my effort into the harnesses, guardrails and code review that keep their output accountable. Before that I led the web development team, and earlier the academics committee, of the **FEU Tech ACM Student Chapter**. My thesis, **KitaKo**, puts Taglish-aware image search directly on your phone.
+- **Agents:** at Ed3N I direct coding agents across two production projects. My own effort goes into the harnesses, guardrails and code review that keep their output accountable.
+- **Machine learning:** I led Team DiagNodes to win the **Philippine Junior Data Science Challenge 2026** with **EpiLag-PH**, and built the model that forecasts dengue cases 2–8 weeks ahead.
+- **On-device AI:** my thesis, **KitaKo**, searches your photos in Taglish, entirely on an Android phone.
+
+I also led the web development team, and earlier the academics committee, of the **FEU Tech ACM Student Chapter**.
 
 <div align="center">
-  <img src="./assets/loyalty-card.svg" width="100%" alt="Loyalty card stamps: 3.8 GPA, DOST-SEI Scholar, University Elite Scholar, Gold Dean's List, FEU Tech CS 2027, ACM Web Lead, Ed3N SWE Intern" />
+  <img src="./assets/loyalty-card.svg" width="100%" alt="Loyalty card stamps: 3.8 GPA, DOST-SEI Scholar, University Elite Scholar, Gold Dean's List, FEU Tech CS 2027, PJDSC 2026 Champion, Ed3N SWE Intern" />
 </div>
 
 <br />
@@ -48,9 +52,9 @@ At Ed3N I work **AI-first**: I direct coding agents instead of hand-writing ever
 <img src="./assets/section-ingredients.svg" width="100%" alt="03 · The Ingredients" />
 
 <div align="center">
-  <img src="./assets/ingredients.svg" width="100%" alt="Chalkboard menu. House Blend: Python, TypeScript, JavaScript, SQL, Next.js, React, Tailwind CSS, PostgreSQL, Git. Seasonal: C++, Dart, Flutter, FastAPI, PyTorch, ONNX. Experimental: agentic development, prompt and harness engineering, LoRA fine-tuning, SigLIP-2, ANN indexing." />
+  <img src="./assets/ingredients.svg" width="100%" alt="Chalkboard menu, with the project that used each skill. AI and ML: PyTorch, LoRA fine-tuning, SigLIP-2, ONNX INT8, ANN indexing, LightGBM and SHAP, agentic development, prompt and harness engineering. Backend and data: Python, FastAPI, PostgreSQL, SQL, C++, Git. Web and mobile: TypeScript, JavaScript, Next.js, React, Tailwind CSS, Flutter, Dart." />
   <br /><br />
-  <img src="https://skillicons.dev/icons?i=py,ts,js,postgres,nextjs,react,tailwind,git,cpp,dart,flutter,fastapi,pytorch,supabase,prisma,vite&perline=16" alt="Tech icons" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,postgres,cpp,ts,js,nextjs,react,tailwind,flutter,dart,supabase,prisma,vite,git&perline=16" alt="Tech icons" />
 </div>
 
 <br />
@@ -59,18 +63,18 @@ At Ed3N I work **AI-first**: I direct coding agents instead of hand-writing ever
 <img src="./assets/section-menu.svg" width="100%" alt="04 · Signature Drinks" />
 
 <p align="center">
-  <a href="https://github.com/TadeyRuk/Homestead"><img src="./assets/drink-homestead.svg" width="49%" alt="Homestead: co-op NASA Space Apps 2026 game" /></a>
-  <a href="https://fit-cs-expo.vercel.app"><img src="./assets/drink-cs-expo.svg" width="49%" alt="CS Expo 2026 website" /></a>
+  <a href="https://epilag.vercel.app"><img src="./assets/drink-epilag.svg" width="49%" alt="EpiLag-PH: dengue forecasts 2–8 weeks ahead, PJDSC 2026 champion" /></a>
+  <a href="https://kitako-stochastic4.vercel.app"><img src="./assets/drink-kitako.svg" width="49%" alt="KitaKo: on-device Taglish image search" /></a>
 </p>
 <p align="center">
-  <a href="https://kitako-stochastic4.vercel.app"><img src="./assets/drink-kitako.svg" width="49%" alt="KitaKo: on-device Taglish image search" /></a>
-  <a href="https://romeo-04.github.io/kislap/"><img src="./assets/drink-kislap.svg" width="49%" alt="Kislap: reading game for Grades 1–3" /></a>
+  <a href="https://tessera-jade-gamma.vercel.app"><img src="./assets/drink-tessera.svg" width="49%" alt="Tessera: medicine interaction risks from a photo, each linked to its FDA label" /></a>
+  <a href="https://romeo-04.github.io/kislap/"><img src="./assets/drink-kislap.svg" width="49%" alt="Kislap: reading game for Grades 1–3 with in-browser speech recognition" /></a>
 </p>
 <p align="center">
   <sub>
-    <b>Homestead</b> <a href="https://github.com/TadeyRuk/Homestead">code</a> &nbsp;·&nbsp;
-    <b>CS Expo</b> <a href="https://fit-cs-expo.vercel.app">live</a> &nbsp;·&nbsp;
+    <b>EpiLag-PH</b> <a href="https://epilag.vercel.app">live</a> / <a href="https://github.com/Romeo-04/epilag">code</a> &nbsp;·&nbsp;
     <b>KitaKo</b> <a href="https://kitako-stochastic4.vercel.app">live</a> / <a href="https://github.com/Emyol/Stochastic4-Website">code</a> &nbsp;·&nbsp;
+    <b>Tessera</b> <a href="https://tessera-jade-gamma.vercel.app">live</a> / <a href="https://github.com/Romeo-04/tessera">code</a> &nbsp;·&nbsp;
     <b>Kislap</b> <a href="https://romeo-04.github.io/kislap/">play</a> / <a href="https://github.com/Romeo-04/kislap">code</a>
   </sub>
 </p>
@@ -82,15 +86,17 @@ At Ed3N I work **AI-first**: I direct coding agents instead of hand-writing ever
 
 | No. | Item | Tasting notes | Brewed with | Order |
 |:-:|:--|:--|:--|:-:|
-| `No.05` | **CitySense Live Geo** | Geospatial cockpit for urban planning, on live WMTS/WMS layers | TypeScript · Leaflet · Vite · Node.js | [code](https://github.com/Romeo-04/citysense-live-geo) |
-| `No.06` | **TrackHab** | Habit tracker with contribution-style heatmaps | Next.js · Prisma · PostgreSQL · NextAuth | [live](https://smart-habit-tracker-fawn.vercel.app) · [code](https://github.com/Romeo-04/smart-habit-tracker) |
-| `No.07` | **Archeon** | AI architectural-memory tool built at the Cognee hackathon | Python · Cognee · Knowledge Graphs · LLMs | [live](https://kishiagaytano.github.io/archeon/) · [code](https://github.com/kishiagaytano/archeon) |
-| `No.08` | **FinHealth Platform** | Recommendation engine for Philippine rural banks | FastAPI · React · scikit-learn · Pydantic | [code](https://github.com/Romeo-04/finhealth-saas) |
-| `No.09` | **Cha-Tsing** | Offline-first personal-finance PWA with a monkey mascot | React · Vite · PWA | [live](https://romeo-04.github.io/Cha-Tsing/) · [code](https://github.com/Romeo-04/Cha-Tsing) |
-| `No.10` | **STARSight** | Civic-tech dashboard for DOST-SEI's STAR program | FastAPI · pandas · Nuxt 3 · Leaflet · Chart.js | [code](https://github.com/Romeo-04/datara) |
-| `No.11` | **Codex Fuel** | VS Code sidebar that tracks your Codex CLI usage | TypeScript · VS Code Extension API | [code](https://github.com/Romeo-04/codex-fuel) |
-| `No.12` | **ArkiRev** | Floor-plan diff tool for construction reviews | Python · Streamlit | [code](https://github.com/Romeo-04/arki-rev) |
+| `No.05` | **Archeon** | Answers why a codebase changed, and marks each answer as cited, inferred or unknown | Python · Cognee · Knowledge Graphs · LLMs | [live](https://kishiagaytano.github.io/archeon/) · [code](https://github.com/kishiagaytano/archeon) |
+| `No.06` | **FinHealth Platform** | Explainable health scores and micro-insurance advice for Philippine rural banks | FastAPI · React · scikit-learn · Pydantic | [code](https://github.com/Romeo-04/finhealth-saas) |
+| `No.07` | **CitySense Live Geo** | Geospatial cockpit for urban planning, with a DeepSeek R1-backed planning assistant | TypeScript · Leaflet · Vite · Node.js | [code](https://github.com/Romeo-04/citysense-live-geo) |
+| `No.08` | **STARSight** | Civic-tech dashboard for DOST-SEI's STAR program | FastAPI · pandas · Nuxt 3 · Leaflet · Chart.js | [code](https://github.com/Romeo-04/datara) |
+| `No.09` | **Codex Fuel** | VS Code sidebar that tracks your Codex CLI usage | TypeScript · VS Code Extension API | [code](https://github.com/Romeo-04/codex-fuel) |
+| `No.10` | **CS Expo 2026** | Event platform for FEU Tech's Computer Science capstone showcase | Next.js · Supabase · PostgreSQL · Zod | [live](https://fit-cs-expo.vercel.app) |
+| `No.11` | **Homestead** | Co-op space-mission game for the NASA Space Apps Challenge 2026 | TypeScript · Canvas · PeerJS · Web Audio | [play](https://seedlign.itch.io/homestead) · [code](https://github.com/TadeyRuk/Homestead) |
+| `No.12` | **TrackHab** | Habit tracker with contribution-style heatmaps | Next.js · Prisma · PostgreSQL · NextAuth | [live](https://smart-habit-tracker-fawn.vercel.app) · [code](https://github.com/Romeo-04/smart-habit-tracker) |
 | `No.13` | **ACMX Merch Shop** | E-commerce for a 400+ member student org | Next.js 14 · Prisma · Supabase · Zustand · GSAP | *in-house* |
+| `No.14` | **Cha-Tsing** | Offline-first personal-finance PWA with a monkey mascot | React · Vite · PWA | [live](https://romeo-04.github.io/Cha-Tsing/) · [code](https://github.com/Romeo-04/Cha-Tsing) |
+| `No.15` | **ArkiRev** | Floor-plan diff tool for construction reviews | Python · Streamlit | [code](https://github.com/Romeo-04/arki-rev) |
 
 <br />
 

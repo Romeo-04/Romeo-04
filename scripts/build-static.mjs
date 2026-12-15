@@ -39,7 +39,7 @@ const STEAM_CSS = `
 // =====================================================================
 async function header() {
   const W = 1200, H = 500;
-  const tagline = wrap("Building thoughtful systems across full-stack web, on-device machine learning, and agent-driven development.", 360, 17, 0.5);
+  const tagline = wrap("I build AI that people can check: forecasting models, on-device search and guardrails for coding agents.", 360, 17, 0.5);
 
   const person = (x, shirt, skin, hair, cupSide = 1, delay = 0) => `
   <g class="bob" style="animation-delay:${delay}s">
@@ -147,13 +147,13 @@ async function header() {
   <g fill="${C.ink}"><rect x="384" y="54" width="3" height="6"/><rect x="389" y="51" width="3" height="9"/><rect x="394" y="48" width="3" height="12"/><rect x="401" y="50" width="16" height="9" rx="2.5"/></g>
   ${t(66, 104, "01 / 08 · STOREFRONT", { size: 13, fill: C.label, ls: 2.4 })}
   <line x1="66" y1="118" x2="414" y2="118" stroke="${C.lineStrong}"/>
-  ${t(66, 148, "Software & AI Engineer · FEU Tech", { size: 15, fill: C.inkMuted })}
+  ${t(66, 148, "AI Engineer · Computer Science, FEU Tech", { size: 15, fill: C.inkMuted })}
   ${t(66, 188, "Jhezra A. Tolentino", { f: "lilita", size: 36, fill: C.ink })}
   ${tagline.map((l, i) => t(66, 220 + i * 25, l, { size: 17, fill: C.inkSoft })).join("")}
   ${[
     ["BUILDING", "A fintech platform & an agent platform at Ed3N"],
     ["EXPLORING", "On-device retrieval & agent harness engineering"],
-    ["LOOKING FOR", "SWE internships & research opportunities"],
+    ["LOOKING FOR", "AI engineering internships & research roles"],
   ]
     .map(([k, v], i) => t(66, 312 + i * 50, k, { size: 12, fill: C.label, ls: 2 }) + t(66, 332 + i * 50, v, { size: 14.5, fill: C.ink }))
     .join("")}
@@ -174,7 +174,7 @@ async function header() {
 .swing{animation:swing 4s ease-in-out infinite;transform-origin:1135px 262px}
 @keyframes swing{50%{transform:rotate(3deg)}}`;
 
-  await save("header.svg", await svg({ w: W, h: H, body, css, title: "Jhezra's Café — Jhezra A. Tolentino, Software & AI Engineer" }));
+  await save("header.svg", await svg({ w: W, h: H, body, css, title: "Jhezra's Café — Jhezra A. Tolentino, AI Engineer" }));
 }
 
 // =====================================================================
@@ -214,7 +214,7 @@ async function loyalty() {
     ["ELITE", "SCHOLAR"],
     ["GOLD", "DEAN'S LIST"],
     ["CS '27", "FEU TECH"],
-    ["ACM", "WEB LEAD"],
+    ["PJDSC", "CHAMPION"],
     ["ED3N", "SWE INTERN"],
   ];
   const body = `
@@ -239,7 +239,7 @@ ${stamps
   .join("")}`;
   const css = `.stamp{animation:stamp .5s cubic-bezier(.2,1.4,.4,1) both}
 @keyframes stamp{0%{opacity:0;transform:scale(1.6)}100%{opacity:1;transform:scale(1)}}`;
-  await save("loyalty-card.svg", await svg({ w: W, h: H, body, css, title: "Loyalty card: 3.8 GPA, DOST-SEI Scholar, University Elite Scholar, Gold Dean's List, FEU Tech CS 2027, ACM Web Lead, Ed3N SWE Intern" }));
+  await save("loyalty-card.svg", await svg({ w: W, h: H, body, css, title: "Loyalty card: 3.8 GPA, DOST-SEI Scholar, University Elite Scholar, Gold Dean's List, FEU Tech CS 2027, PJDSC 2026 Champion, Ed3N SWE Intern" }));
 }
 
 // =====================================================================
@@ -247,10 +247,18 @@ ${stamps
 // =====================================================================
 async function chalkboard() {
   const W = 1200, H = 470;
+  // [column, note, [skill, where it was used]]
   const cols = [
-    ["House Blend", "the daily drivers", "●●●", ["Python", "TypeScript", "JavaScript", "SQL", "Next.js", "React", "Tailwind CSS", "PostgreSQL", "Git"]],
-    ["Seasonal", "on rotation", "●●○", ["C++", "Dart", "Flutter", "FastAPI", "PyTorch", "ONNX"]],
-    ["Experimental", "the barista's lab", "●○○", ["Agentic development", "Prompt & harness eng.", "LoRA fine-tuning", "SigLIP-2", "ANN indexing"]],
+    ["AI & ML", "the house specialty", [
+      ["PyTorch", "KitaKo"], ["LoRA fine-tuning", "KitaKo"], ["SigLIP-2", "KitaKo"], ["ONNX INT8", "KitaKo"], ["ANN indexing", "KitaKo"],
+      ["LightGBM + SHAP", "EpiLag-PH"], ["Agentic development", "Ed3N"], ["Prompt & harness eng.", "Ed3N"],
+    ]],
+    ["Backend & Data", "what it all runs on", [
+      ["Python", "EpiLag-PH"], ["FastAPI", "Ed3N"], ["PostgreSQL", "Ed3N"], ["SQL", "CS Expo"], ["C++", "KitaKo"], ["Git", "everything"],
+    ]],
+    ["Web & Mobile", "how people reach it", [
+      ["TypeScript", "Kislap"], ["JavaScript", "EpiLag-PH"], ["Next.js", "CS Expo"], ["React", "Kislap"], ["Tailwind CSS", "CS Expo"], ["Flutter", "KitaKo"], ["Dart", "KitaKo"],
+    ]],
   ];
   const chalk = "#f3ead8";
   const body = `
@@ -262,21 +270,21 @@ async function chalkboard() {
 <g filter="url(#chalk)">
   ${t(W / 2, 78, "Today's Blend", { f: "kalam", size: 42, fill: chalk, anchor: "middle", weight: 700 })}
   <path d="M480 94 q120 10 240 -2" stroke="${C.accent}" stroke-width="3" fill="none" stroke-linecap="round"/>
-  ${t(W - 54, 64, "strength ●●● bold  ●○○ light", { f: "courier", size: 13, fill: "#bdb3a2", anchor: "end" })}
+  ${t(W - 54, 64, "ingredient ···· where I used it", { f: "courier", size: 13, fill: "#bdb3a2", anchor: "end" })}
   ${cols
-    .map(([name, sub, dots, items], c) => {
+    .map(([name, sub, items], c) => {
       const x = 64 + c * 370;
       return (
         t(x, 148, name, { f: "kalam", size: 30, fill: "#f0a27f", weight: 700 }) +
         t(x, 172, sub, { size: 14, fill: "#bdb3a2" }) +
         items
-          .map((it, i) => {
+          .map(([it, where], i) => {
             const y = 210 + i * 26.5;
             const lw = textWidth(it, 18, 0.5);
             return (
               t(x, y, it, { size: 18, fill: chalk }) +
-              `<line x1="${x + lw + 10}" y1="${y - 4}" x2="${x + 270}" y2="${y - 4}" stroke="${chalk}" stroke-width="1.6" stroke-dasharray="1 6" opacity=".55"/>` +
-              t(x + 316, y, dots, { f: "courier", size: 15, fill: "#f0a27f", anchor: "end" })
+              `<line x1="${x + lw + 10}" y1="${y - 4}" x2="${x + 306 - textWidth(where, 15, 0.6)}" y2="${y - 4}" stroke="${chalk}" stroke-width="1.6" stroke-dasharray="1 6" opacity=".55"/>` +
+              t(x + 316, y, where, { f: "courier", size: 15, fill: "#f0a27f", anchor: "end" })
             );
           })
           .join("")
@@ -288,7 +296,7 @@ async function chalkboard() {
 </g>
 ${cup(1110, 418, 0.9, "#f0a27f", true)}
 ${cup(1062, 418, 0.75, chalk, true)}`;
-  await save("ingredients.svg", await svg({ w: W, h: H, body, css: STEAM_CSS, title: "Tech stack chalkboard: House Blend, Seasonal and Experimental ingredients" }));
+  await save("ingredients.svg", await svg({ w: W, h: H, body, css: STEAM_CSS, title: "Tech stack chalkboard: AI and ML, backend and data, web and mobile, each with the project that used it" }));
 }
 
 // =====================================================================
@@ -296,14 +304,9 @@ ${cup(1062, 418, 0.75, chalk, true)}`;
 // =====================================================================
 const DRINKS = [
   {
-    id: "homestead", name: "Homestead", tag: "GAME", role: "PILOT & COMMS · TEAM OF 6",
-    desc: "A co-op survival game built for the NASA Space Apps Challenge 2026, with peer-to-peer multiplayer running right in the browser.",
-    stack: ["TypeScript", "HTML5 Canvas", "Vite", "PeerJS", "Web Audio API"], cta: "Open code",
-  },
-  {
-    id: "cs-expo", name: "CS Expo 2026", tag: "EVENT", role: "BACKEND DEV · RELEASE MAINTAINER",
-    desc: "The event platform for FEU Tech's Computer Science capstone showcase: schedules, projects and everything in between.",
-    stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Zod"], cta: "Live demo",
+    id: "epilag", name: "EpiLag-PH", tag: "ML", role: "TEAM LEAD & ML ENGINEER",
+    desc: "Champion, Philippine Junior Data Science Challenge 2026. Forecasts dengue cases 2–8 weeks ahead and tells health offices what to do.",
+    stack: ["Python", "LightGBM", "SHAP", "JavaScript", "Three.js"], cta: "Live demo + code",
   },
   {
     id: "kitako", name: "KitaKo", tag: "RESEARCH", role: "PRODUCT MANAGER · STOCHASTIC 4",
@@ -311,9 +314,14 @@ const DRINKS = [
     stack: ["PyTorch", "Flutter", "ONNX", "C++", "SigLIP-2", "LoRA"], cta: "Live demo + code",
   },
   {
-    id: "kislap", name: "Kislap", tag: "EDTECH", role: "LEAD DEVELOPER · TEAM OF 4",
-    desc: "A free reading game for Grades 1–3, with speech recognition that runs entirely in the browser. No servers, no sign-ups.",
-    stack: ["React", "TypeScript", "Vite", "Transformers.js", "PWA"], cta: "Play + code",
+    id: "tessera", name: "Tessera", tag: "HEALTH AI", role: "DEVELOPER",
+    desc: "Turns a photo of medicine bottles into a ranked list of interaction risks. Each one links to its FDA label, and it asks when it is unsure.",
+    stack: ["Python", "FastAPI", "React Native", "Expo", "NVIDIA Nemotron"], cta: "Live demo + code",
+  },
+  {
+    id: "kislap", name: "Kislap", tag: "SPEECH AI", role: "LEAD DEVELOPER · TEAM OF 4",
+    desc: "A free reading game for Grades 1–3. A speech model in the browser checks each word a child reads, and no audio leaves the device.",
+    stack: ["Transformers.js", "React", "TypeScript", "Vite", "PWA"], cta: "Play + code",
   },
 ];
 
@@ -361,6 +369,7 @@ async function receipt() {
   const jobs = [
     ["SOFTWARE ENGINEERING INTERN", "Ed3N Ventures", "JUL 2026 - NOW", [
       "AI-first development across two production projects, directing coding agents",
+      "Harness design, agent workflows, guardrails & code review",
       "Fintech backend in Next.js 15, TypeScript & PostgreSQL for a creator revenue-financing platform",
       "Channel-agnostic FastAPI backend pairing Telegram & WhatsApp bots",
     ]],
@@ -428,14 +437,14 @@ async function wall() {
   const W = 1200, H = 600;
   const frames = [
     ["Competitions", [
+      ["Champion", "PH Junior Data Science Challenge · 2026"],
       ["Champion", "National IT Skills Olympics · 2026"],
       ["Champion", "CyberXploit CTF · 2026"],
       ["1st Runner-Up", "GDG PUP SEEN CTF · 2026"],
       ["3rd Place", "P&G Next AIdeathon · 2026"],
       ["3rd Place", "OpenAI Campus Hackathon · 2026"],
-      ["Top 10 Finalist", "PJDSC & CSSprint Hackathon · 2026"],
-      ["Finalist", "Start-A-Ton Datathon · 2026"],
-      ["Finalist", "Algolympics · 2025"],
+      ["Top 10 Finalist", "CSSprint Hackathon · 2026"],
+      ["Finalist", "Start-A-Ton 2026 · Algolympics 2025"],
     ]],
     ["Honors", [
       ["DOST-SEI Scholar", "Science Education Institute · ongoing"],
