@@ -104,7 +104,7 @@ I also led the backend for **CS Expo 2026**, and before that the web team of the
 <img src="./assets/section-roast.svg" width="100%" alt="06 · The Roast Log" />
 
 <p align="center">
-  <img src="./assets/roast-log.svg" width="560" alt="Receipt: Incoming IT Intern at Procter & Gamble (from Jan 2027); Software Engineering Intern at ED3N Ventures (Jul 2026 to now); Head of Development, Backend for CS Expo 2026 (Sep to Nov 2026); Lead Web Developer, FEU Tech ACM (Aug 2025 to Aug 2026); Director for Academics, FEU Tech ACM (Aug 2024 to Aug 2025); BS Computer Science at FEU Institute of Technology, class of 2027" />
+  <img src="./assets/roast-log.svg" width="560" alt="Receipt: Incoming IT Intern at Procter & Gamble (from Jan 2027); Software Engineering Intern at ED3N Ventures (Jul to Dec 2026); Head of Development, Backend for CS Expo 2026 (Sep to Nov 2026); Lead Web Developer, FEU Tech ACM (Aug 2025 to Aug 2026); Director for Academics, FEU Tech ACM (Aug 2024 to Aug 2025); BS Computer Science at FEU Institute of Technology, class of 2027" />
 </p>
 
 <br />
