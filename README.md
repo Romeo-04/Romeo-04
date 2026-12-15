@@ -63,14 +63,14 @@ At Ed3N I work **AI-first**: I direct coding agents instead of hand-writing ever
   <a href="https://fit-cs-expo.vercel.app"><img src="./assets/drink-cs-expo.svg" width="49%" alt="CS Expo 2026 website" /></a>
 </p>
 <p align="center">
-  <a href="https://kitako-eight.vercel.app"><img src="./assets/drink-kitako.svg" width="49%" alt="KitaKo: on-device Taglish image search" /></a>
+  <a href="https://kitako-stochastic4.vercel.app"><img src="./assets/drink-kitako.svg" width="49%" alt="KitaKo: on-device Taglish image search" /></a>
   <a href="https://romeo-04.github.io/kislap/"><img src="./assets/drink-kislap.svg" width="49%" alt="Kislap: reading game for Grades 1–3" /></a>
 </p>
 <p align="center">
   <sub>
     <b>Homestead</b> <a href="https://github.com/TadeyRuk/Homestead">code</a> &nbsp;·&nbsp;
     <b>CS Expo</b> <a href="https://fit-cs-expo.vercel.app">live</a> &nbsp;·&nbsp;
-    <b>KitaKo</b> <a href="https://kitako-eight.vercel.app">live</a> / <a href="https://github.com/Emyol/Stochastic4-Website">code</a> &nbsp;·&nbsp;
+    <b>KitaKo</b> <a href="https://kitako-stochastic4.vercel.app">live</a> / <a href="https://github.com/Emyol/Stochastic4-Website">code</a> &nbsp;·&nbsp;
     <b>Kislap</b> <a href="https://romeo-04.github.io/kislap/">play</a> / <a href="https://github.com/Romeo-04/kislap">code</a>
   </sub>
 </p>
