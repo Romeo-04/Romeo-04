@@ -370,7 +370,7 @@ async function receipt() {
     ["INCOMING IT INTERN", "Procter & Gamble", "FROM JAN 2027", [
       "Global Business Services (GBS)",
     ]],
-    ["SOFTWARE ENGINEERING INTERN", "ED3N Ventures", "JUL 2026 - NOW", [
+    ["SOFTWARE ENGINEERING INTERN", "ED3N Ventures", "JUL 2026 - DEC 2026", [
       "Redesigned an AI agent's onboarding prompt; 12 dissatisfied beta testers moved to full use",
       "FastAPI backend for Telegram & WhatsApp agent onboarding, tests grown from 23 to 40",
       "Six agent instruction sets, plus guardrails for credentials, version control & regulated language",
