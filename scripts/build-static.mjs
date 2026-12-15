@@ -151,8 +151,8 @@ async function header() {
   ${t(66, 188, "Jhezra A. Tolentino", { f: "lilita", size: 36, fill: C.ink })}
   ${tagline.map((l, i) => t(66, 220 + i * 25, l, { size: 17, fill: C.inkSoft })).join("")}
   ${[
-    ["BUILDING", "A fintech platform & an agent platform at Ed3N"],
-    ["EXPLORING", "On-device retrieval & agent harness engineering"],
+    ["BUILDING", "AI agents & a lending marketplace at ED3N"],
+    ["EXPLORING", "On-device retrieval & agent guardrails"],
     ["LOOKING FOR", "AI engineering internships & research roles"],
   ]
     .map(([k, v], i) => t(66, 312 + i * 50, k, { size: 12, fill: C.label, ls: 2 }) + t(66, 332 + i * 50, v, { size: 14.5, fill: C.ink }))
@@ -239,7 +239,7 @@ ${stamps
   .join("")}`;
   const css = `.stamp{animation:stamp .5s cubic-bezier(.2,1.4,.4,1) both}
 @keyframes stamp{0%{opacity:0;transform:scale(1.6)}100%{opacity:1;transform:scale(1)}}`;
-  await save("loyalty-card.svg", await svg({ w: W, h: H, body, css, title: "Loyalty card: 3.8 GPA, DOST-SEI Scholar, University Elite Scholar, Gold Dean's List, FEU Tech CS 2027, PJDSC 2026 Champion, Ed3N SWE Intern" }));
+  await save("loyalty-card.svg", await svg({ w: W, h: H, body, css, title: "Loyalty card: 3.8 GPA, DOST-SEI Scholar, University Elite Scholar, Gold Dean's List, FEU Tech CS 2027, PJDSC 2026 Champion, ED3N SWE Intern" }));
 }
 
 // =====================================================================
@@ -249,15 +249,15 @@ async function chalkboard() {
   const W = 1200, H = 470;
   // [column, note, [skill, where it was used]]
   const cols = [
-    ["AI & ML", "the house specialty", [
-      ["PyTorch", "KitaKo"], ["LoRA fine-tuning", "KitaKo"], ["SigLIP-2", "KitaKo"], ["ONNX INT8", "KitaKo"], ["ANN indexing", "KitaKo"],
-      ["LightGBM + SHAP", "EpiLag-PH"], ["Agentic development", "Ed3N"], ["Prompt & harness eng.", "Ed3N"],
+    ["ML & Retrieval", "the house specialty", [
+      ["PyTorch", "KitaKo"], ["SigLIP-2 + LoRA", "KitaKo"], ["Model evaluation", "KitaKo"], ["HNSW vector search", "KitaKo"], ["ONNX + INT8", "KitaKo"],
+      ["LightGBM", "EpiLag-PH"], ["Conformal prediction", "EpiLag-PH"], ["SHAP", "EpiLag-PH"],
     ]],
-    ["Backend & Data", "what it all runs on", [
-      ["Python", "EpiLag-PH"], ["FastAPI", "Ed3N"], ["PostgreSQL", "Ed3N"], ["SQL", "CS Expo"], ["C++", "KitaKo"], ["Git", "everything"],
+    ["LLM & Agents", "with the safety on", [
+      ["System-prompt design", "ED3N"], ["Agent instructions", "ED3N"], ["Agent guardrails", "ED3N"], ["AI-assisted dev", "ED3N"], ["Knowledge graphs", "Archeon"], ["Cognee", "Archeon"],
     ]],
-    ["Web & Mobile", "how people reach it", [
-      ["TypeScript", "Kislap"], ["JavaScript", "EpiLag-PH"], ["Next.js", "CS Expo"], ["React", "Kislap"], ["Tailwind CSS", "CS Expo"], ["Flutter", "KitaKo"], ["Dart", "KitaKo"],
+    ["Software", "how people reach it", [
+      ["Python", "EpiLag-PH"], ["FastAPI", "ED3N"], ["TypeScript", "Kislap"], ["React", "Kislap"], ["Next.js", "CS Expo"], ["SQL + Supabase", "CS Expo"], ["Flutter + Dart", "KitaKo"], ["C++", "KitaKo"],
     ]],
   ];
   const chalk = "#f3ead8";
@@ -294,9 +294,9 @@ async function chalkboard() {
   <line x1="${64 + 370 - 30}" y1="132" x2="${64 + 370 - 30}" y2="420" stroke="${chalk}" stroke-width="1.4" stroke-dasharray="2 8" opacity=".3"/>
   <line x1="${64 + 740 - 30}" y1="132" x2="${64 + 740 - 30}" y2="420" stroke="${chalk}" stroke-width="1.4" stroke-dasharray="2 8" opacity=".3"/>
 </g>
-${cup(1110, 418, 0.9, "#f0a27f", true)}
-${cup(1062, 418, 0.75, chalk, true)}`;
-  await save("ingredients.svg", await svg({ w: W, h: H, body, css: STEAM_CSS, title: "Tech stack chalkboard: AI and ML, backend and data, web and mobile, each with the project that used it" }));
+${cup(716, 418, 0.9, "#f0a27f", true)}
+${cup(668, 418, 0.75, chalk, true)}`;
+  await save("ingredients.svg", await svg({ w: W, h: H, body, css: STEAM_CSS, title: "Tech stack chalkboard: ML and retrieval, LLMs and agents, software, each with the project that used it" }));
 }
 
 // =====================================================================
@@ -309,8 +309,8 @@ const DRINKS = [
     stack: ["Python", "LightGBM", "SHAP", "JavaScript", "Three.js"], cta: "Live demo + code",
   },
   {
-    id: "kitako", name: "KitaKo", tag: "RESEARCH", role: "PRODUCT MANAGER · STOCHASTIC 4",
-    desc: "Undergraduate thesis: on-device Android image search that understands Taglish queries, powered by a fine-tuned SigLIP-2.",
+    id: "kitako", name: "KitaKo", tag: "RESEARCH", role: "THESIS LEAD · MODEL & ANN INDEXING",
+    desc: "Undergraduate thesis: Taglish photo search that runs fully on an Android phone. Fine-tuning SigLIP-2 raised Recall@1 from 0.27 to 0.41.",
     stack: ["PyTorch", "Flutter", "ONNX", "C++", "SigLIP-2", "LoRA"], cta: "Live demo + code",
   },
   {
@@ -367,11 +367,18 @@ ${t(pad, 392, "served at jhez-cafe.vercel.app", { f: "kalam", size: 18, fill: C.
 async function receipt() {
   const W = 640, pad = 46;
   const jobs = [
-    ["SOFTWARE ENGINEERING INTERN", "Ed3N Ventures", "JUL 2026 - NOW", [
-      "AI-first development across two production projects, directing coding agents",
-      "Harness design, agent workflows, guardrails & code review",
-      "Fintech backend in Next.js 15, TypeScript & PostgreSQL for a creator revenue-financing platform",
-      "Channel-agnostic FastAPI backend pairing Telegram & WhatsApp bots",
+    ["INCOMING IT INTERN", "Procter & Gamble", "FROM JAN 2027", [
+      "Global Business Services (GBS)",
+    ]],
+    ["SOFTWARE ENGINEERING INTERN", "ED3N Ventures", "JUL 2026 - NOW", [
+      "Redesigned an AI agent's onboarding prompt; 12 dissatisfied beta testers moved to full use",
+      "FastAPI backend for Telegram & WhatsApp agent onboarding, tests grown from 23 to 40",
+      "Six agent instruction sets, plus guardrails for credentials, version control & regulated language",
+      "Income verification & blind lender bidding for a pre-launch lending marketplace",
+    ]],
+    ["HEAD OF DEVELOPMENT, BACKEND", "CS Expo 2026, FEU Tech", "SEP 2026 - NOV 2026", [
+      "Led the backend team: modules, code review & branching rules",
+      "QR registration & door scanners that catch duplicates offline",
     ]],
     ["LEAD WEB DEVELOPER", "FEU Tech ACM Student Chapter", "AUG 2025 - AUG 2026", [
       "Led a team of beginner & junior devs building the chapter website",
@@ -405,7 +412,7 @@ async function receipt() {
   parts.push(pair((y += 22), "FEU Institute of Technology", "CLASS OF 2027"));
   parts.push(t(pad, (y += 22), "BS Computer Science · Software Engineering", { f: "courier", size: fs, fill: C.inkSoft }));
   parts.push(line((y += 22)));
-  parts.push(pair((y += 30), "SUBTOTAL", "3 ROLES"));
+  parts.push(pair((y += 30), "SUBTOTAL", "5 ROLES"));
   parts.push(pair((y += 22), "GPA", "3.8 / 4.00"));
   parts.push(pair((y += 30), "TOTAL", "STILL BREWING", { size: 20, weight: 700 }));
   parts.push(line((y += 22)));
@@ -456,7 +463,8 @@ async function wall() {
       ["3rd Runner-Up", "First Gen Code Green · 2024"],
       ["3rd Placer", "Kode Kombat Subservience · 2023"],
     ]],
-    ["Certifications", [
+    ["Programs & Certs", [
+      ["GCI World 2026", "University of Tokyo, Matsuo-Iwasawa Lab"],
       ["AI Engineer for Data Scientists", "DataCamp"],
       ["Associate Data Analyst", "DataCamp"],
       ["IT Specialist: Python", "Certiport"],
@@ -497,7 +505,7 @@ ${frames
   })
   .join("")}
 ${t(W - 40, H - 6, "...and more on the website", { f: "kalam", size: 17, fill: C.screen, anchor: "end" })}`;
-  await save("on-the-wall.svg", await svg({ w: W, h: H, body, title: "On the wall: competitions, honors and certifications" }));
+  await save("on-the-wall.svg", await svg({ w: W, h: H, body, title: "On the wall: competitions, honors, programs and certifications" }));
 }
 
 // =====================================================================
