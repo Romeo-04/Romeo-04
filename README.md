@@ -15,7 +15,7 @@
 <a href="https://jhez-cafe.vercel.app"><img src="https://img.shields.io/badge/Visit_the_Café-C4552F?style=for-the-badge&logo=buymeacoffee&logoColor=FFFAF3" alt="Visit the café (portfolio)" /></a>
 <a href="https://www.linkedin.com/in/jhezra-tolentino/"><img src="https://img.shields.io/badge/LinkedIn-2B1A10?style=for-the-badge&logo=linkedin&logoColor=FFFAF3" alt="LinkedIn" /></a>
 <a href="mailto:jhezraang@gmail.com"><img src="https://img.shields.io/badge/Email-2B1A10?style=for-the-badge&logo=gmail&logoColor=FFFAF3" alt="Email" /></a>
-<a href="https://jhez-cafe.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Résumé-F5E8D6?style=for-the-badge&logo=readdotcv&logoColor=2B1A10" alt="Résumé (PDF)" /></a>
+<a href="https://jhez-cafe.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-F5E8D6?style=for-the-badge&logo=readdotcv&logoColor=2B1A10" alt="Resume (PDF)" /></a>
 
 <br />
 
