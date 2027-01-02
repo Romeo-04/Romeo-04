@@ -1,7 +1,7 @@
 // Brews the live stats cards from the GitHub GraphQL API.
 //   GITHUB_TOKEN=... GH_USER=Romeo-04 node scripts/brew-stats.mjs [outDir]
 import { mkdir, writeFile } from "node:fs/promises";
-import { C, esc, svg, textWidth } from "./lib.mjs";
+import { C, svg, text as t, widthOf } from "./lib.mjs";
 
 const USER = process.env.GH_USER || "Romeo-04";
 const TOKEN = process.env.GITHUB_TOKEN;
@@ -82,97 +82,93 @@ const now = new Date();
 const stamp = now.toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric", timeZone: "Asia/Manila" }).toUpperCase();
 const fmtDay = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "2-digit", month: "short", timeZone: "UTC" }).toUpperCase();
 
-const t = (x, y, s, { f = "courier", size = 18, fill = C.ink, anchor = "start", ls = 0, weight } = {}) =>
-  `<text x="${x}" y="${y}" class="f-${f}" font-size="${size}" fill="${fill}" text-anchor="${anchor}"${ls ? ` letter-spacing="${ls}"` : ""}${weight ? ` font-weight="${weight}"` : ""}>${esc(s)}</text>`;
+const W = 590, H = 660, pad = 42;
 
-const W = 590, H = 640, pad = 40;
+/** An order ticket that fills the picture, torn at the bottom. */
+function slip(paper) {
+  const teeth = 32;
+  let d = `M8 20Q8 6 22 6H${W - 22}Q${W - 8} 6 ${W - 8} 20V${H - 20}`;
+  for (let i = 0; i < teeth; i++) d += `l${-(W - 16) / teeth / 2} 11l${-(W - 16) / teeth / 2} -11`;
+  return `<path d="${d}Z" fill="${paper}"/>`;
+}
+const dots = (y, from, to, colour) => `<path d="M${from} ${y}H${to}" stroke="${colour}" stroke-width="2" stroke-dasharray="2 4" opacity=".6"/>`;
+
+/** A label and a value with dots between them. */
+function row(y, label, value, { size = 20, fill = C.ink } = {}) {
+  const from = pad + widthOf(label, "courier", size) + 9;
+  const to = W - pad - widthOf(value, "courier", size) - 9;
+  return t(pad, y, label, { f: "courier", size, fill }) + dots(y - 4, from, to, fill) + t(W - pad, y, value, { f: "courier", size, fill, anchor: "end" });
+}
 
 // =====================================================================
-// TODAY'S TAB — receipt of the year
+// TODAY'S TAB: the year on an order ticket
 // =====================================================================
 async function tab() {
-  const dash = (y) => `<line x1="${pad}" y1="${y}" x2="${W - pad}" y2="${y}" stroke="${C.inkMuted}" stroke-width="1.4" stroke-dasharray="5 5"/>`;
-  const row = (y, a, b, o = {}) => t(pad, y, a, o) + t(W - pad, y, b, { anchor: "end", ...o });
-  const items = [
-    ["Commits", cc.totalCommitContributions],
-    ["Pull requests", cc.totalPullRequestContributions],
-    ["Issues opened", cc.totalIssueContributions],
-    ["Code reviews", cc.totalPullRequestReviewContributions],
-    ["Repos contributed to", cc.totalRepositoriesWithContributedCommits],
+  const rows = [
+    ["Commits", fmt(cc.totalCommitContributions)],
+    ["Pull requests", fmt(cc.totalPullRequestContributions)],
+    ["Issues opened", fmt(cc.totalIssueContributions)],
+    ["Code reviews", fmt(cc.totalPullRequestReviewContributions)],
+    ["Repos contributed to", fmt(cc.totalRepositoriesWithContributedCommits)],
+    ["Current streak", `${current} day${current === 1 ? "" : "s"}`],
+    ["Longest streak", `${longest} days`],
+    ["Busiest day", `${busiest.contributionCount} on ${fmtDay(busiest.date)}`],
   ];
   const max = Math.max(...weeks, 1);
   const bw = (W - pad * 2) / weeks.length;
   const bars = weeks
     .map((v, k) => {
-      const h = Math.max(3, (v / max) * 58);
-      return `<rect class="bar" style="animation-delay:${k * 0.05}s" x="${pad + k * bw + 2}" y="${542 - h}" width="${bw - 4}" height="${h}" rx="2" fill="${k === weeks.length - 1 ? C.accent : C.inkSoft}"/>`;
+      const h = Math.max(4, (v / max) * 84);
+      return `<rect class="bar" style="animation-delay:${k * 0.05}s" x="${pad + k * bw + 2}" y="${552 - h}" width="${bw - 4}" height="${h}" rx="5" fill="${k === weeks.length - 1 ? C.red : C.ink}"/>`;
     })
     .join("");
-  const paper = (() => {
-    let p = `M0 12`;
-    for (let x = 0; x < W; x += 16) p += ` L${x + 8} 2 L${x + 16} 12`;
-    p += ` L${W} ${H - 12}`;
-    for (let x = W; x > 0; x -= 16) p += ` L${x - 8} ${H - 2} L${x - 16} ${H - 12}`;
-    return p + " Z";
-  })();
-  const body = `
-<path d="${paper}" fill="#fffdf8" stroke="${C.lineStrong}" stroke-width="1.5"/>
-${t(W / 2, 68, "TODAY'S TAB", { f: "lilita", size: 42, anchor: "middle", ls: 3 })}
-${t(W / 2, 98, `@${USER.toUpperCase()} · BREWED ${stamp}`, { size: 15, fill: C.inkMuted, anchor: "middle", ls: 1 })}
-${dash(118)}
-${row(150, "QTY  ITEM (PAST 12 MONTHS)", "", { size: 15, fill: C.label, weight: 700 })}
-${items.map(([k, v], n) => row(184 + n * 31, `${String(n + 1).padStart(2, "0")}   ${k}`, fmt(v))).join("")}
-${dash(324)}
-${row(358, "Current streak", `${current} day${current === 1 ? "" : "s"}`)}
-${row(389, "Longest streak", `${longest} days`)}
-${row(420, "Busiest day", `${fmtDay(busiest.date)} · ${busiest.contributionCount}`)}
-${dash(442)}
-${t(pad, 470, "LAST 16 WEEKS", { size: 14, fill: C.label, weight: 700, ls: 1 })}
-${bars}
-${dash(562)}
-${row(592, "TOTAL", `${fmt(cc.contributionCalendar.totalContributions)} contribs`, { size: 22, weight: 700 })}
-${t(W / 2, 620, `★ ${fmt(stars)} stars · ${fmt(user.followers.totalCount)} regulars · ${fmt(repos.length)} repos`, { size: 15, fill: C.inkMuted, anchor: "middle" })}`;
+  const body =
+    slip(C.honey) +
+    t(pad, 76, "Today’s tab", { f: "lilita", size: 50, fill: C.ink }) +
+    t(pad, 106, `The past 12 months, brewed ${stamp}`, { f: "courier", size: 17 }) +
+    rows.map(([k, v], n) => row(150 + n * 33, k, v)).join("") +
+    t(pad, 428, "Last 16 weeks", { f: "courier", size: 17 }) +
+    bars +
+    t(pad, 600, `${fmt(cc.contributionCalendar.totalContributions)} contributions`, { f: "lilita", size: 35, fill: "#a30d00" }) +
+    t(pad, 627, `${fmt(stars)} stars, ${fmt(user.followers.totalCount)} regulars, ${fmt(repos.length)} repos`, { f: "courier", size: 17 });
   const css = `.bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow .7s ease-out both}@keyframes grow{from{transform:scaleY(0)}}`;
-  return svg({ w: W, h: H, body, css, title: `${USER}'s contributions: ${cc.contributionCalendar.totalContributions} in the past year` });
+  return svg({ w: W, h: H, body, css, title: `${USER}’s contributions: ${cc.contributionCalendar.totalContributions} in the past year` });
 }
 
 // =====================================================================
-// HOUSE ROAST — language blend
+// THE HOUSE BLEND: languages
 // =====================================================================
 async function blend() {
-  const roast = ["#2b1a10", "#5a3420", "#8b5a2c", "#c4552f", "#e08a5f", "#e9b98f", "#cdbba5"];
-  const barW = W - pad * 2;
+  const colours = [C.red, C.honey, C.berry, C.lemon, C.caramel, "#8a63e0", C.foam];
+  const width = W - pad * 2;
   let x = pad;
-  const segs = top
-    .map(([n, p], k) => {
-      const w = Math.max(p * barW, 3);
-      const r = `<rect x="${x}" y="156" width="${w}" height="36" fill="${roast[k]}"/>`;
+  const parts = top
+    .map(([, p], k) => {
+      const w = Math.max(p * width, 3);
+      const part = `<rect x="${x}" y="132" width="${w}" height="54" fill="${colours[k]}"/>`;
       x += w;
-      return r;
+      return part;
     })
     .join("");
   const list = top
-    .map(([n, p], k) => {
-      const y = 252 + k * 46;
-      const pct = `${(p * 100).toFixed(1)}%`;
-      const lw = textWidth(n, 20, 0.58);
-      return `<circle cx="${pad + 10}" cy="${y - 6}" r="10" fill="${roast[k]}"/>` +
-        t(pad + 32, y, n, { f: "varela", size: 20 }) +
-        `<line x1="${pad + 46 + lw}" y1="${y - 5}" x2="${W - pad - 82}" y2="${y - 5}" stroke="${C.inkMuted}" stroke-dasharray="1 6" stroke-width="1.6" stroke-linecap="round"/>` +
-        t(W - pad, y, pct, { size: 19, weight: 700, anchor: "end" });
+    .map(([name, p], k) => {
+      const y = 246 + k * 50;
+      const value = `${(p * 100).toFixed(1)}%`;
+      return (
+        `<ellipse cx="${pad + 11}" cy="${y - 10}" rx="9" ry="13" fill="${colours[k]}" transform="rotate(28 ${pad + 11} ${y - 10})"/>` +
+        t(pad + 36, y, name, { f: "lilita", size: 30, fill: colours[k] === C.red ? "#ff6a4d" : colours[k] === "#8a63e0" ? "#b79bff" : colours[k] }) +
+        dots(y - 6, pad + 50 + widthOf(name, "lilita", 30), W - pad - widthOf(value, "courier", 23) - 10, C.foam) +
+        t(W - pad, y, value, { f: "courier", size: 23, fill: C.foam, anchor: "end" })
+      );
     })
     .join("");
-  const body = `
-<rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="28" fill="${C.screen}" stroke="${C.lineStrong}" stroke-width="2"/>
-${t(pad, 62, "HOUSE ROAST · BYTES × REPOS", { f: "varela", size: 15, fill: C.label, ls: 2.4 })}
-${t(pad, 112, "The Blend", { f: "lilita", size: 48 })}
-${t(W - pad, 106, `${repos.length} repos ground`, { f: "kalam", size: 26, fill: C.accent, anchor: "end" })}
-<clipPath id="pill"><rect x="${pad}" y="156" width="${barW}" height="36" rx="18"/></clipPath>
-<g clip-path="url(#pill)">${segs}</g>
-<rect x="${pad}" y="156" width="${barW}" height="36" rx="18" fill="none" stroke="${C.lineStrong}"/>
-${list}
-<line x1="${pad}" y1="${H - 52}" x2="${W - pad}" y2="${H - 52}" stroke="${C.line}" stroke-width="2"/>
-${t(pad, H - 24, "roasted fresh daily from the GitHub API", { f: "kalam", size: 22, fill: C.inkMuted })}`;
+  const body =
+    slip(C.roast) +
+    t(pad, 76, "House blend", { f: "lilita", size: 50, fill: C.caramel }) +
+    t(pad, 106, `${repos.length} repos ground, by bytes and repos`, { f: "courier", size: 17, fill: C.foam }) +
+    `<clipPath id="bar"><rect x="${pad}" y="132" width="${width}" height="54" rx="16"/></clipPath><g clip-path="url(#bar)">${parts}</g>` +
+    list +
+    t(pad, 622, "Roasted daily from the GitHub API", { f: "courier", size: 17, fill: C.foam });
   return svg({ w: W, h: H, body, title: `Language blend: ${top.map(([n, p]) => `${n} ${(p * 100).toFixed(1)}%`).join(", ")}` });
 }
 
