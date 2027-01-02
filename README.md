@@ -7,7 +7,7 @@
 </a>
 
 <a href="https://jhez-cafe.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=19&duration=3000&pause=1100&color=C4552F&center=true&vCenter=true&width=760&lines=Now+brewing%3A+AI+agents+at+ED3N+Ventures;Dengue+forecasts+2%E2%80%938+weeks+ahead;Taglish+image+search+that+runs+on+your+phone;Open+for+AI+engineering+internships+%26+research" alt="Now brewing: AI agents at ED3N Ventures" />
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=19&duration=3000&pause=1100&color=C4552F&center=true&vCenter=true&width=760&lines=Next+up%3A+IT+intern+at+Procter+%26+Gamble;Dengue+forecasts+2%E2%80%938+weeks+ahead;Taglish+image+search+that+runs+on+your+phone;Open+for+AI+engineering+internships+%26+research" alt="Next up: IT intern at Procter &amp; Gamble" />
 </a>
 
 <br />
@@ -34,11 +34,11 @@
 <a name="about"></a>
 <img src="./assets/section-about.svg" width="100%" alt="02 · About the Barista" />
 
-Hi, I'm **Jhezra**. I build AI systems and the software that makes them useful. I'm a Computer Science student at **FEU Institute of Technology** (Software Engineering, class of 2027), a **DOST-SEI** and **University Elite Scholar**, and a Software Engineering Intern at **ED3N Ventures**. In January 2027 I join **Procter & Gamble** (Global Business Services) as an IT intern.
+Hi, I'm **Jhezra**. I build AI systems and the software that makes them useful. I'm a Computer Science student at **FEU Institute of Technology** (Software Engineering, class of 2027), and a **DOST-SEI** and **University Elite Scholar**. I was a Software Engineering Intern at **ED3N Ventures** from July to December 2026, and in January 2027 I join **Procter & Gamble** (Global Business Services) as an IT intern.
 
 - **On-device AI:** I lead model performance and search indexing for my thesis, **KitaKo**, which searches your photos in Taglish, entirely on an Android phone. Fine-tuning raised Recall@1 from 0.27 to 0.41, and a search takes about a third of a second.
 - **Machine learning:** I led Team DiagNodes to win the **Philippine Junior Data Science Challenge 2026** with **EpiLag-PH**, and built the model that forecasts dengue cases 2–8 weeks ahead.
-- **Agents:** at ED3N I work on an AI agent's system prompt, a backend that connects agents to Telegram and WhatsApp, and the instructions and guardrails that keep coding agents accountable.
+- **Agents:** at ED3N Ventures I worked on an AI agent's system prompt, a backend that connected agents to Telegram and WhatsApp, and the instructions and guardrails that kept coding agents accountable.
 
 I also led the backend for **CS Expo 2026**, and before that the web team of the **FEU Tech ACM Student Chapter**.
 
