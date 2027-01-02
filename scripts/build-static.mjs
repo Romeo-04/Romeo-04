@@ -151,7 +151,7 @@ async function header() {
   ${t(66, 188, "Jhezra A. Tolentino", { f: "lilita", size: 36, fill: C.ink })}
   ${tagline.map((l, i) => t(66, 220 + i * 25, l, { size: 17, fill: C.inkSoft })).join("")}
   ${[
-    ["BUILDING", "AI agents & a lending marketplace at ED3N"],
+    ["NEXT UP", "IT intern at Procter & Gamble, GBS"],
     ["EXPLORING", "On-device retrieval & agent guardrails"],
     ["LOOKING FOR", "AI engineering internships & research roles"],
   ]
